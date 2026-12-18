@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clay Alternative: n8n + Python Intent Lead Sniper ($39)</title>
+  <meta name="description" content="Clay alternative using self-hosted n8n + Python HTML pre-filter: $39 one-time + under $5/mo API cost vs $300-$1,000/mo Clay and Apollo subscriptions." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://4869-yinxu.github.io/china-factory-audit/clay-killer.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Clay Alternative: n8n + Python Intent Lead Sniper ($39 vs $300/mo)" />
+  <meta property="og:description" content="Replace $300-$1,000/mo Clay and Apollo seats with 3 import-ready n8n workflows and a zero-dependency Python HTML pre-filter that cuts LLM tokens by ~80-95%." />
+  <meta property="og:url" content="https://4869-yinxu.github.io/china-factory-audit/clay-killer.html" />
+  <meta property="og:type" content="article" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Clay Alternative: n8n + Python Intent Lead Sniper ($39)" />
+  <meta name="twitter:description" content="$39 one-time + <$5/mo API vs $300-$1,000/mo Clay/Apollo. Includes 3 n8n workflows, Python pre-filter, and Notion CRM." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does the Clay-Killer Intent Lead Sniper Kit replace a $300+/mo Clay subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Instead of paying monthly seat and credit markups, you run 3 self-hosted n8n workflows paired with a Python 3 standard-library pre-filter (prefilter.py) that strips HTML scripts, navbars, and ads before calling gpt-4o-mini. You pay $39 once for the kit and under $5/month in direct API usage for 1,000+ enriched leads."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is included in the $39 Clay-Killer Intent Lead Sniper Kit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You get 3 import-ready n8n JSON workflows (Reddit/Forum Intent Sniper, Google Maps Website Enricher, and AI Icebreaker Outreach Router), the zero-dependency Python 3 prefilter.py with unit tests, an import-ready Notion Lead Sniper CRM CSV template, and a 15-minute Setup Handbook."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I still pay for Clay instead of using an n8n + Python workflow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Choose Clay if you need 75+ built-in waterfall contact providers (like mobile phone numbers and verified work emails) in a single no-code spreadsheet without managing your own API keys, or if a non-technical SDR team needs instant point-and-click table enrichment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the Python pre-filter require paid scraping APIs or third-party pip packages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. prefilter.py uses Python 3 standard library modules only (html.parser, json, re, argparse, hashlib) to strip boilerplate, extract emails and outbound links, deduplicate URLs/domains, and cut raw HTML character and token counts by 75% to 95% before your LLM node runs."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --ok: #15803d;
+      --ok-bg: #f0fdf4;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+    }
+    .nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+    .nav-links a {
+      margin-left: 18px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); font-weight: 600; }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 32px;
+      margin-top: 24px;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin: 0 0 16px;
+    }
+    .lead {
+      font-size: 1.08rem;
+      color: #1e293b;
+      background: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin: 34px 0 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 12px;
+      font-size: 0.95rem;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: #f1f5f9;
+      font-weight: 700;
+    }
+    .table-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    .badge-ok {
+      display: inline-block;
+      background: var(--ok-bg);
+      color: var(--ok);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .badge-bad {
+      display: inline-block;
+      background: var(--danger-bg);
+      color: var(--danger);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .cta-box {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 28px;
+      margin: 32px 0;
+    }
+    .cta-box h3 { margin: 0 0 10px; font-size: 1.3rem; }
+    .cta-box p { color: #cbd5e1; margin: 0 0 18px; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-primary {
+      display: inline-block;
+      background: #14b8a6;
+      color: #0f172a;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      display: inline-block;
+      border: 1px solid #64748b;
+      color: #f8fafc;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .faq-item { margin-bottom: 18px; }
+    .faq-item strong { display: block; margin-bottom: 4px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-top: 32px;
+    }
+    @media (max-width: 640px) {
+      article { padding: 24px 18px; }
+      h1 { font-size: 1.55rem; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">China Factory &amp; Sourcing Ops</a>
+      <nav class="nav-links">
+        <a href="index.html">Factory Audit</a>
+        <a href="vs-qima-sgs.html">vs QIMA &amp; SGS</a>
+        <a href="clay-killer.html" class="active">Clay Alternative ($39)</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article>
+      <h1>Clay Alternative: n8n + Python Intent Lead Sniper ($39 vs $300/mo)</h1>
+
+      <p class="lead">
+        Pick <strong>Clay or Apollo</strong> if you want 75+ built-in waterfall contact providers inside a no-code spreadsheet with zero API setup. Pick the <strong>Clay-Killer Intent Lead Sniper Kit</strong> ($39 one-time + &lt;$5/mo API) if you want full ownership of your outbound pipeline without $300&ndash;$1,000/month recurring seats.
+      </p>
+
+      <h2 id="comparison">Clay/Apollo vs. Clay-Killer Kit: Cost, Architecture &amp; Trade-Offs</h2>
+      <p>
+        Most solo SaaS founders, AI freelancers, and boutique agencies only use 10% of Clay&mdash;scraping a prospect&rsquo;s site, extracting pain points, and drafting a personalized email&mdash;while paying enterprise credit markups on raw HTML noise. Stripping HTML boilerplate in Python before the LLM node cuts token volume by 75%&ndash;95%.
+      </p>
+
+      <table>
+        <caption>2026 Comparison: Clay / Apollo ($300&ndash;$1,000/mo) vs. Clay-Killer Kit ($39 One-Time)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Dimension</th>
+            <th scope="col">Clay / Apollo Stack</th>
+            <th scope="col">Clay-Killer Kit (n8n + Python)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Cost Model</th>
+            <td><span class="badge-bad">$300 &ndash; $1,000+ / month</span> (recurring seat + credit tiers &amp; overage packs)</td>
+            <td><span class="badge-ok">$39 one-time</span> + <strong>&lt;$5 / month</strong> in direct OpenAI (<code>gpt-4o-mini</code>) API calls</td>
+          </tr>
+          <tr>
+            <th scope="row">Annualized Spend</th>
+            <td>$3,600 &ndash; $12,000+ / year</td>
+            <td>~$99 first year (kit + 12 mo API), ~$60/year thereafter</td>
+          </tr>
+          <tr>
+            <th scope="row">HTML &amp; Token Efficiency</th>
+            <td>Sends bloated page payloads or charges per enrichment credit per row</td>
+            <td><code>prefilter.py</code> (Python 3 stdlib) strips <code>&lt;script&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;footer&gt;</code>, ads &amp; SVGs, reducing tokens by ~80%&ndash;95%</td>
+          </tr>
+          <tr>
+            <th scope="row">Lead Sources Included</th>
+            <td>Managed B2B contact database + waterfall enrichment providers</td>
+            <td>3 n8n workflows: Reddit/Forum Intent Sniper, Google Maps Website Enricher, and AI Icebreaker Router</td>
+          </tr>
+          <tr>
+            <th scope="row">CRM &amp; Outreach Output</th>
+            <td>Native CRM sync on higher plans; exports to sequencers</td>
+            <td>Import-ready Notion Lead Sniper CRM CSV + human-in-the-loop Gmail Drafts &amp; Slack alerts</td>
+          </tr>
+          <tr>
+            <th scope="row">Setup &amp; Maintenance</th>
+            <td>Instant cloud UI; zero self-hosting required</td>
+            <td>15-minute setup on self-hosted or cloud n8n; requires your own OpenAI/Google Places keys</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">
+        Cost math note: Running 1,000 B2B websites through <code>prefilter.py</code> reduces raw HTML (~4,400+ chars/page) down to ~1,000 chars (~270 tokens), keeping <code>gpt-4o-mini</code> extraction under $1&ndash;$5/month.
+      </p>
+
+      <h2 id="whats-inside">What&rsquo;s Inside the $39 Clay-Killer Kit</h2>
+      <ul>
+        <li><strong>Workflow 01 &mdash; Reddit &amp; Forum Intent Sniper (<code>01_reddit_forum_intent_sniper.json</code>):</strong> Polls subreddit RSS feeds, filters buying-intent keywords in Code, scores intent 1&ndash;10 via LLM, and routes high-intent leads (&ge;7) into Notion.</li>
+        <li><strong>Workflow 02 &mdash; Google Maps &amp; Website Enricher (<code>02_google_maps_website_enricher.json</code>):</strong> Fetches local/B2B businesses, pulls their homepage, strips HTML noise, extracts emails, summarizes pain points, and saves to Notion.</li>
+        <li><strong>Workflow 03 &mdash; AI Icebreaker Outreach Router (<code>03_ai_icebreaker_outreach_router.json</code>):</strong> Watches Notion for enriched leads with verified emails, drafts a &lt;90-word plain-text icebreaker, and creates a safe Gmail Draft (never auto-sends).</li>
+        <li><strong>Zero-Dependency Python Pre-Filter (<code>python_prefilter/prefilter.py</code>):</strong> Pure Python 3 standard library script + <code>unittest</code> suite that strips boilerplate, deduplicates URLs/domains, and reports exact token savings.</li>
+        <li><strong>Notion Lead Sniper CRM Template + 15-Min Setup Handbook:</strong> Importable CSV schema and step-by-step env var guide.</li>
+      </ul>
+
+      <h2 id="where-clay-wins">Where Clay Is the Better Choice</h2>
+      <p>
+        Self-hosted n8n + Python is not for every team. Stay on Clay if any of these apply to your workflow:
+      </p>
+      <ul>
+        <li><strong>You Need 75+ Waterfall Contact Providers Out of the Box:</strong> If your outbound depends on mobile phone numbers, verified work emails across 10+ data vendors, and LinkedIn company-headcount signals without managing separate API subscriptions, Clay&rsquo;s native waterfall is faster to operate.</li>
+        <li><strong>Non-Technical SDR Teams:</strong> If SDRs need a visual spreadsheet UI to test ad-hoc columns and prompts daily without touching n8n nodes, JSON, or Python scripts, Clay&rsquo;s UX justifies the seat price.</li>
+        <li><strong>Enterprise CRM Governance:</strong> Large revenue teams needing native Salesforce/HubSpot bi-directional sync, shared credit pools, and SOC 2 vendor consolidation are better served by Clay&rsquo;s managed platform.</li>
+      </ul>
+
+      <div class="cta-box" id="cta">
+        <h3>Own Your Outbound Stack for $39 One-Time</h3>
+        <p>
+          Download the 3 n8n JSON workflows, the Python 3 HTML pre-filter, Notion CRM template, and 15-minute Setup Handbook on Gumroad.
+        </p>
+        <div class="cta-actions">
+          <a class="btn-primary" href="https://yinxu.gumroad.com/l/clay-killer-lead-sniper" target="_blank" rel="noopener">Get Clay-Killer Kit ($39 on Gumroad)</a>
+          <a class="btn-secondary" href="mailto:yinxu4869@gmail.com?subject=Clay-Killer%20Lead%20Sniper%20Kit%20Question">Questions? Email yinxu4869@gmail.com</a>
+        </div>
+      </div>
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <strong>How does the Clay-Killer Intent Lead Sniper Kit replace a $300+/mo Clay subscription?</strong>
+        Instead of paying monthly seat and credit markups, you run 3 self-hosted n8n workflows paired with a Python 3 standard-library pre-filter (<code>prefilter.py</code>) that strips HTML scripts, navbars, and ads before calling <code>gpt-4o-mini</code>. You pay $39 once for the kit and under $5/month in direct API usage for 1,000+ enriched leads.
+      </div>
+      <div class="faq-item">
+        <strong>What is included in the $39 Clay-Killer Intent Lead Sniper Kit?</strong>
+        You get 3 import-ready n8n JSON workflows (Reddit/Forum Intent Sniper, Google Maps Website Enricher, and AI Icebreaker Outreach Router), the zero-dependency Python 3 <code>prefilter.py</code> with unit tests, an import-ready Notion Lead Sniper CRM CSV template, and a 15-minute Setup Handbook.
+      </div>
+      <div class="faq-item">
+        <strong>When should I still pay for Clay instead of using an n8n + Python workflow?</strong>
+        Choose Clay if you need 75+ built-in waterfall contact providers (like mobile phone numbers and verified work emails) in a single no-code spreadsheet without managing your own API keys, or if a non-technical SDR team needs instant point-and-click table enrichment.
+      </div>
+      <div class="faq-item">
+        <strong>Does the Python pre-filter require paid scraping APIs or third-party pip packages?</strong>
+        No. <code>prefilter.py</code> uses Python 3 standard library modules only (<code>html.parser</code>, <code>json</code>, <code>re</code>, <code>argparse</code>, <code>hashlib</code>) to strip boilerplate, extract emails and outbound links, deduplicate URLs/domains, and cut raw HTML character and token counts by 75% to 95% before your LLM node runs.
+      </div>
+    </article>
+
+    <footer>
+      <p>Clay-Killer Intent Lead Sniper Kit &middot; <a href="index.html" style="color: inherit;">China Factory Audit</a> &middot; Contact: yinxu4869@gmail.com</p>
+    </footer>
+  </main>
+</body>
+</html>
