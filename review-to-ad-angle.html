@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turn 1-Star Competitor Reviews into Meta &amp; TikTok Ad Hooks (2026)</title>
+  <meta name="description" content="Turn 1-3 star competitor reviews into Meta and TikTok ad hooks in 5 minutes using a $29 Python + n8n Voice-of-Customer mining kit vs $99+/mo SaaS." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://4869-yinxu.github.io/china-factory-audit/review-to-ad-angle.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Turn 1-Star Competitor Reviews into Meta &amp; TikTok Ad Hooks (2026)" />
+  <meta property="og:description" content="Extract verbatim buyer pain points from 1-3 star reviews and generate Meta/TikTok ad hooks + Amazon bullets with a $29 one-time Python + n8n kit." />
+  <meta property="og:url" content="https://4869-yinxu.github.io/china-factory-audit/review-to-ad-angle.html" />
+  <meta property="og:type" content="article" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="1-Star Competitor Reviews to Meta &amp; TikTok Ad Hooks ($29 Kit)" />
+  <meta name="twitter:description" content="$29 one-time Python + n8n VoC mining kit vs Manual VA/Copywriter vs $99+/mo Review SaaS." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does the $29 Review-to-Ad-Angle Mining Kit turn 1-star reviews into ad hooks?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You export competitor reviews as CSV or JSON and run review_miner.py (Python 3 standard library). It filters 1-3 star complaints, clusters recurring themes (shipping, sizing, durability, packaging, support), extracts verbatim customer phrases, and outputs ready-to-test Meta/TikTok ad hooks and Amazon bullet points."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is included in the $29 Competitor Review-to-Ad-Angle Mining Kit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The zip package includes python_miner/review_miner.py with a passing unittest suite and sample_reviews.csv, an import-ready n8n workflow (review_to_ad_angles.json), a Notion Ad Hook Matrix CSV template, and a step-by-step Setup Handbook."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is a $99+/mo Review SaaS or a human copywriter better than this $29 kit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Choose a $99+/mo Review SaaS if you need automated daily scraping and live sentiment dashboards across 100+ Amazon ASINs. Choose a senior DTC copywriter if you need full creative strategy, UGC video scripting, and brand voice direction beyond raw Voice-of-Customer hooks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does review_miner.py require paid API keys or third-party Python libraries?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. review_miner.py runs offline using Python 3 standard library modules only, so you can cluster complaints and draft initial hooks with zero API cost—or optionally connect the included n8n workflow to your own LLM key for extra creative variations."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --ok: #15803d;
+      --ok-bg: #f0fdf4;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+    }
+    .nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+    .nav-links a {
+      margin-left: 18px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); font-weight: 600; }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 32px;
+      margin-top: 24px;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin: 0 0 16px;
+    }
+    .lead {
+      font-size: 1.08rem;
+      color: #1e293b;
+      background: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin: 34px 0 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 12px;
+      font-size: 0.95rem;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: #f1f5f9;
+      font-weight: 700;
+    }
+    .table-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    .badge-ok {
+      display: inline-block;
+      background: var(--ok-bg);
+      color: var(--ok);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .badge-bad {
+      display: inline-block;
+      background: var(--danger-bg);
+      color: var(--danger);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .cta-box {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 28px;
+      margin: 32px 0;
+    }
+    .cta-box h3 { margin: 0 0 10px; font-size: 1.3rem; }
+    .cta-box p { color: #cbd5e1; margin: 0 0 18px; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-primary {
+      display: inline-block;
+      background: #14b8a6;
+      color: #0f172a;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      display: inline-block;
+      border: 1px solid #64748b;
+      color: #f8fafc;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .faq-item { margin-bottom: 18px; }
+    .faq-item strong { display: block; margin-bottom: 4px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-top: 32px;
+    }
+    @media (max-width: 640px) {
+      article { padding: 24px 18px; }
+      h1 { font-size: 1.55rem; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">China Factory &amp; Sourcing Ops</a>
+      <nav class="nav-links">
+        <a href="index.html">Factory Audit</a>
+        <a href="vs-qima-sgs.html">vs QIMA &amp; SGS</a>
+        <a href="clay-killer.html">Clay Alternative ($39)</a>
+        <a href="review-to-ad-angle.html" class="active">Review-to-Ad ($29)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article>
+      <h1>Turn 1-Star Competitor Reviews into Meta &amp; TikTok Ad Hooks (2026)</h1>
+
+      <p class="lead">
+        Pick a <strong>$99+/mo Review SaaS or senior copywriter</strong> if you need automated daily ASIN tracking or full UGC video production. Pick the <strong>$29 Review-to-Ad-Angle Mining Kit</strong> to cluster 1&ndash;3 star competitor complaints in minutes and ship verbatim Meta, TikTok, and Amazon hooks.
+      </p>
+
+      <h2 id="comparison">Comparison: $29 One-Time Kit vs. Manual VA/Copywriter vs. $99+/mo Review SaaS</h2>
+      <p>
+        The highest-converting Meta and TikTok ad hooks rarely come from brainstorming in a blank doc&mdash;they come directly from the exact words unhappy buyers write in 1&ndash;3 star reviews on Amazon, Trustpilot, and Reddit. Here is how the three ways to mine those reviews compare:
+      </p>
+
+      <table>
+        <caption>2026 Voice-of-Customer Ad Mining Options Compared</caption>
+        <thead>
+          <tr>
+            <th scope="col">Dimension</th>
+            <th scope="col">$29 One-Time Kit (Python + n8n)</th>
+            <th scope="col">Manual VA / Copywriter</th>
+            <th scope="col">$99+/mo Review SaaS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Pricing Model</th>
+            <td><span class="badge-ok">$29 one-time</span> (zero recurring seat fees)</td>
+            <td>$150 &ndash; $1,500+ per product brief or monthly retainer</td>
+            <td><span class="badge-bad">$99 &ndash; $299+ / month</span> ($1,188&ndash;$3,588+/year)</td>
+          </tr>
+          <tr>
+            <th scope="row">Turnaround Time</th>
+            <td><strong>&lt;5 minutes</strong> per CSV/JSON export using <code>review_miner.py</code></td>
+            <td>2 &ndash; 7 business days for manual tagging &amp; copywriting</td>
+            <td>Instant dashboard once ASINs/URLs are connected</td>
+          </tr>
+          <tr>
+            <th scope="row">How It Works</th>
+            <td>Filters 1&ndash;3 star reviews, clusters 5+ pain themes (<code>shipping</code>, <code>sizing</code>, <code>durability</code>, <code>packaging</code>, <code>support</code>), extracts verbatim quotes &amp; generates hooks</td>
+            <td>Human reads 200+ reviews, highlights quotes in a doc, writes ad angles</td>
+            <td>Cloud scraper + hosted NLP sentiment charts &amp; keyword clouds</td>
+          </tr>
+          <tr>
+            <th scope="row">Best Use Case</th>
+            <td>DTC founders, media buyers &amp; Amazon sellers launching new creatives or refreshing fatigued ad accounts fast</td>
+            <td>Brand-new flagship launches needing full creative direction &amp; bespoke storytelling</td>
+            <td>Multi-brand aggregators monitoring 50&ndash;500+ live SKUs daily</td>
+          </tr>
+          <tr>
+            <th scope="row">Honest Limitations</th>
+            <td>Requires exporting your own CSV/JSON reviews (does not auto-scrape Amazon/Trustpilot out of the box)</td>
+            <td>Slow, expensive to iterate weekly, and inconsistent across VAs</td>
+            <td>Expensive recurring subscription for solo brands that only mine reviews before launching ads</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">
+        Note: <code>review_miner.py</code> uses Python 3 standard library only and runs locally with zero API fees; the included n8n workflow optionally connects to your LLM key for extra hook rewrites.
+      </p>
+
+      <h2 id="whats-inside">What&rsquo;s Included in the $29 Mining Kit</h2>
+      <ul>
+        <li><strong><code>python_miner/review_miner.py</code> + <code>unittest</code> Suite:</strong> Parses CSV/JSON review exports, isolates 1&ndash;3 star complaints, clusters recurring themes, extracts verbatim buyer phrases, and outputs Meta/TikTok ad hooks + Amazon bullet points.</li>
+        <li><strong><code>n8n_workflows/review_to_ad_angles.json</code>:</strong> Import-ready n8n workflow to automate review-to-hook generation inside your existing automation stack.</li>
+        <li><strong><code>Notion_Ad_Hook_Matrix_Template.csv</code>:</strong> Ready-to-import Notion database mapping each pain cluster to Hook, Angle, Verbatim Quote, and Ad Status.</li>
+        <li><strong><code>01_Review_Miner_Handbook.md</code>:</strong> Step-by-step setup and creative testing playbook.</li>
+      </ul>
+
+      <h2 id="limitations">Honest Limitations: When to Skip This Kit</h2>
+      <p>
+        This kit is built for fast, repeatable Voice-of-Customer extraction, not full-service creative production. Skip it and choose an alternative when:
+      </p>
+      <ul>
+        <li><strong>You Need Automated Daily ASIN Scraping:</strong> You must supply the exported CSV/JSON review file (e.g., from your own Helium 10/browser export or Shopify/Judge.me CSV). If you need unattended daily scraping across hundreds of competitor listings, use a dedicated $99+/mo Review SaaS.</li>
+        <li><strong>You Need Filmed Video Assets:</strong> The kit outputs written Meta/TikTok hooks, angles, and Amazon bullets&mdash;not edited UGC videos or motion graphics.</li>
+        <li><strong>You Have Zero Reviews in Your Niche Yet:</strong> If you are inventing an entirely new category with zero competitor reviews on Amazon, Trustpilot, or Reddit, customer interviews will serve you better than review mining.</li>
+      </ul>
+
+      <div class="cta-box" id="cta">
+        <h3>Ship Better Meta &amp; TikTok Hooks in 5 Minutes ($29 One-Time)</h3>
+        <p>
+          Download the Python 3 review miner, n8n workflow JSON, Notion Ad Hook Matrix template, and Setup Handbook on Gumroad.
+        </p>
+        <div class="cta-actions">
+          <a class="btn-primary" href="https://yinxu.gumroad.com/l/review-to-ad-angle-kit" target="_blank" rel="noopener">Get Review-to-Ad Kit ($29 on Gumroad)</a>
+          <a class="btn-secondary" href="mailto:yinxu4869@gmail.com?subject=Review-to-Ad-Angle%20Kit%20Question">Questions? Email yinxu4869@gmail.com</a>
+        </div>
+      </div>
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <strong>How does the $29 Review-to-Ad-Angle Mining Kit turn 1-star reviews into ad hooks?</strong>
+        You export competitor reviews as CSV or JSON and run <code>review_miner.py</code> (Python 3 standard library). It filters 1&ndash;3 star complaints, clusters recurring themes (shipping, sizing, durability, packaging, support), extracts verbatim customer phrases, and outputs ready-to-test Meta/TikTok ad hooks and Amazon bullet points.
+      </div>
+      <div class="faq-item">
+        <strong>What is included in the $29 Competitor Review-to-Ad-Angle Mining Kit?</strong>
+        The zip package includes <code>python_miner/review_miner.py</code> with a passing <code>unittest</code> suite and <code>sample_reviews.csv</code>, an import-ready n8n workflow (<code>review_to_ad_angles.json</code>), a Notion Ad Hook Matrix CSV template, and a step-by-step Setup Handbook.
+      </div>
+      <div class="faq-item">
+        <strong>When is a $99+/mo Review SaaS or a human copywriter better than this $29 kit?</strong>
+        Choose a $99+/mo Review SaaS if you need automated daily scraping and live sentiment dashboards across 100+ Amazon ASINs. Choose a senior DTC copywriter if you need full creative strategy, UGC video scripting, and brand voice direction beyond raw Voice-of-Customer hooks.
+      </div>
+      <div class="faq-item">
+        <strong>Does review_miner.py require paid API keys or third-party Python libraries?</strong>
+        No. <code>review_miner.py</code> runs offline using Python 3 standard library modules only, so you can cluster complaints and draft initial hooks with zero API cost&mdash;or optionally connect the included n8n workflow to your own LLM key for extra creative variations.
+      </div>
+    </article>
+
+    <footer>
+      <p>Competitor Review-to-Ad-Angle Mining Kit &middot; <a href="index.html" style="color: inherit;">China Factory Audit</a> &middot; Contact: yinxu4869@gmail.com</p>
+    </footer>
+  </main>
+</body>
+</html>
